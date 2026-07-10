@@ -24,3 +24,8 @@ This project focuses on Missing Data Diagnosis, Imputation Strategy, Outlier Han
 - Director has the highest percentage of missing values.
 - Movies are more common than TV Shows.
 - Most Netflix content was released after 2000.
+
+## Repository
+
+Week 1 Repository Link:
+http://github.com/fatimahrao70-dev/week1-ds-assignment/tree/main
